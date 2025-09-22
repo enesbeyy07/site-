@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Paneli</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Admin Paneli</h1>
+    <nav>
+        <a href="index.html">Ana Sayfa</a> |
+        <a href="gallery.html">Galeri</a>
+    </nav>
+
+    <input type="password" id="adminPass" placeholder="Admin Şifresi">
+    <button onclick="loginAdmin()">Giriş Yap</button>
+
+    <div id="adminPanel">
+        <h3>Fotoğraf Yükle</h3>
+        <input type="text" id="photoURL" placeholder="Fotoğraf URL'si">
+        <button onclick="addPhoto()">Fotoğraf Ekle</button>
+    </div>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
